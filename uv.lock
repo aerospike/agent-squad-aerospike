@@ -73,7 +73,7 @@ wheels = [
 
 [[package]]
 name = "agent-squad-aerospike"
-version = "0.0.1"
+version = "0.0.2"
 source = { editable = "." }
 dependencies = [
     { name = "aerospike-sdk" },
