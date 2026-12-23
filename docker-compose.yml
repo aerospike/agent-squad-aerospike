@@ -1,6 +1,6 @@
 services:
   aerospike:
-    image: aerospike/aerospike-server:8.2.0.1
+    image: aerospike/aerospike-server:8.2.0.2-21
     command: ["--config-file", "/opt/aerospike/etc/aerospike.conf"]
     ports:
       - "3000-3002:3000-3002"
