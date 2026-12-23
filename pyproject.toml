@@ -39,7 +39,7 @@ test = [
   "pytest>=9.0.3,<10",
   "pytest-asyncio>=1.1,<2",
   "pytest-cov>=6.2,<7",
-  "ruff>=0.12,<0.14",
+  "ruff>=0.12,<0.18",
   "twine>=6.1,<7",
 ]
 
